@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Website
 
 This is a modern single-page personal website template inspired by a Figma-style portfolio layout.
@@ -23,3 +24,6 @@ Update these values in `script.js`:
 - Skills list
 - Projects list
 - Contact links
+=======
+# myportfolio
+>>>>>>> ef6742138909ae539fd838a668b36e614c4706ec
