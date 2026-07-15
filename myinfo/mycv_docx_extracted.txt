@@ -1,0 +1,38 @@
+Ahmed Abdalla Shehata
+center252730• Phone:01002067506 • Email: ahmedabdallla01@gmail.com • LinkedIn •address: Egypt
+Summary:
+center1119505I am an aspiring Machine Learning Engineer and currently undergraduate at Minia National University, specializing in Artificial Intelligence. Possesses a solid understanding of AI principles, data modeling, and software development. Eager to leverage skills in Python and TensorFlow or Scikit-learn to build predictive models and intelligent systems. a dedicated team player seeking to contribute to impactful projects while further developing technical expertise.
+Education
+B.Sc. in Computer Science &amp; Artificial Intelligence from Minia National University
+September 2023 – Present
+center246380Grade: B
+Experience
+Microsoft Machine Learning Engineer at Digital Egypt Pioneers, Remote
+October 2026 - Present 
+Data Collection, Cleaning, and Visualization: Gathered, cleaned, and transformed raw data from multiple sources, ensuring accuracy and completeness; created insightful visualizations and dashboards using tools like Beautiful Soup pandas and matplotlib , seaborn to support data-driven decision-making.
+Machine Learning internship at National Telecom Institute, Remote
+September 2024 - November 2026 
+Developed and trained machine learning models for classification and regression tasks, applying data preprocessing, feature engineering, and model evaluation techniques to improve accuracy and reduce overfitting.
+Analyzed and cleaned large datasets using Python (Pandas, NumPy), and visualized insights to support data-driven decisions and model improvements
+center675005Implemented and tested multiple algorithms (e.g., Logistic Regression, Naive Bayes, Decision Trees), comparing performance using metrics such as accuracy, precision, recall, and F1-score. 
+Volunteering
+Team Leader at ministry of youth and sports,  Mallawi, Minia, Egypt
+center240665 November 2023 - December 2024
+Projects
+Cars Price Prediction • ↗
+ Designed an automated pricing model that analyzes vehicle attributes to predict current market value. Leveraged historical car data to train and test machine learning algorithms, providing users with reliable price estimates to assist in buying or selling decisions.
+Customer Retention Analysis • ↗
+ Designed a predictive classification system aimed at forecasting customer turnover within the telecommunications sector. By leveraging historical user data, I identified key factors driving churn, which enabled the implementation of proactive measures to retain valuable customers.
+center75565
+Skills
+Mathematics for AI: Calculus, Statistics and probability, linear algebra
+Programming Languages: Python, c++, c#
+Database: Microsoft SQL Server
+Data Analysis &amp; Visualization: Matplotlib , Seaborn and plotly
+Machine Learning: supervised and unsupervised learning algorithms
+computer Vision: Image preprocessing
+NLP: text preprocessing and analysis, including tokenization, stemming, lemmatization, stop-word removal, and feature extraction (TF-IDF, bag-of-words). Familiar with building basic NLP pipelines for text classification and sentiment analysis using Python libraries such as NLTK and spaCy.
+AI Automation: n8n
+Languages
+Arabic - Native 
+English - Fluent
