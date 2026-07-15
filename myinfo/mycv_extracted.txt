@@ -1,70 +1,61 @@
 Ahmed Abdalla Shehata 
-Data Scientist and Machine Learning Engineer 
-• Phone:01002067506 • Email: ahmedabdallla01@gmail.com • LinkedIn •address: Egypt 
+• Phone: +201002067506 • Email: eng.ahmed.abdalla0@gmail.com • LinkedIn • address: Egypt 
 Summary: 
-I am an aspiring Machine Learning Engineer and currently undergraduate at Minia National University, 
-specializing in Artificial Intelligence. Possesses a solid understanding of AI principles, data modeling, and 
-software development. Eager to leverage skills in Python and TensorFlow or Scikit-learn to build 
-predictive models and intelligent systems. a dedicated team player seeking to contribute to impactful 
-projects while further developing technical expertise. 
+AI undergraduate with hands-on experience in machine learning, predictive modeling, and data analytics 
+through internships at Digital Egypt Pioneers, Matsuo-Iwasawa Lab (University of Tokyo), and the National 
+Telecom Institute. Skilled in Python, SQL, TensorFlow, Scikit-learn, and Power BI, with experience 
+developing end-to-end machine learning solutions from exploratory data analysis to model evaluation. 
+Passionate about applying AI to solve real-world business challenges. 
+ 
 Education 
 • B.Sc. in Computer Science & Artificial Intelligence from Minia National University 
 September 2023 – Present 
  Grade: B 
 Experience 
+• Data Scientist Intern at Matsuo-Iwasawa Lab U-Tokyo , Remote March 2026  
 • Microsoft Machine Learning Engineer at Digital Egypt Pioneers, Remote 
-October 2026 - Present  
-o Data Collection, Cleaning, and Visualization: Gathered, cleaned, and transformed raw 
-data from multiple sources, ensuring accuracy and completeness; created insightful 
-visualizations and dashboards using tools like Beautiful Soup pandas and matplotlib , 
-seaborn to support data-driven decision-making. 
+October 2025 - Present  
 • Machine Learning internship at National Telecom Institute, Remote 
-September 2024 - November 2026  
-o Developed and trained machine learning models for classification and regression tasks, 
-applying data preprocessing, feature engineering, and model evaluation techniques to 
-improve accuracy and reduce overfitting. 
-o Analyzed and cleaned large datasets using Python (Pandas, NumPy), and visualized 
-insights to support data-driven decisions and model improvements 
-o Implemented and tested multiple algorithms (e.g., Logistic Regression, Naive Bayes, 
-Decision Trees), comparing performance using metrics such as accuracy, precision, recall, 
-and F1-score.  
-Skills 
-• Mathematics for AI: Strong academic foundation in Linear Algebra, Calculus, and Probability & 
-Statistics, applying these mathematical concepts to understand the mechanics behind machine 
-learning algorithms. 
-• Programming Languages: Python, c++, c# 
-• Database: Microsoft SQL Server 
-
-• Data Analysis & Visualization: Skilled in interpreting complex datasets and visualizing findings 
-using tools like Matplotlib and Seaborn to derive actionable insights and communicate data 
-trends effectively. 
-• Machine Learning: Solid understanding of supervised and unsupervised learning algorithms, 
-including Linear Regression, Decision Trees, and K-Means Clustering. Capable of training, testing, 
-and optimizing models for predictive analysis. 
-• Deep Learning: Knowledgeable in the fundamentals of Neural Networks and Deep Learning 
-architectures. Familiar with building and training basic models using frameworks like TensorFlow 
-or PyTorch. 
-• Computer Vision: Image preprocessing 
-• NLP: Experience in text preprocessing and analysis, including tokenization, stemming, 
-lemmatization, stop-word removal, and feature extraction (TF-IDF , bag-of-words). Familiar with 
-building basic NLP pipelines for text classification and sentiment analysis using Python libraries 
-such as NLTK and spaCy. 
-• AI Automation: n8n 
+September 2024 - November 2024 
 Volunteering 
-Team Leader at ministry of youth and sports,  Mallawi, Minia, Egypt 
+Team Leader at ministry of youth and sports, Naway, Mallawi, Minia, Egypt 
  November 2023 - December 2024 
 Projects 
+• Real-Time Anomaly Detection for IoT Sensor Streams ↗ 
+o Developed and evaluated real-time anomaly detection models for industrial water 
+treatment systems using multivariate time-series sensor data. Built a complete data 
+preprocessing and feature engineering pipeline, implemented LSTM Autoencoder and 
+USAD models, and achieved up to 97% detection accuracy with high ROC-AUC 
+performance for cyber-attack and anomaly detection. 
+• Retail Sales Data Analysis Dashboard 
+o Performed data cleaning, preprocessing, and Exploratory Data Analysis (EDA) using Python 
+on the Superstore Sales dataset. Analyzed sales, profits, customer segments, and regional 
+performance, then created interactive Power BI dashboards to visualize insights and 
+support data-driven business decisions. 
+ 
+
 • Cars Price Prediction • ↗ 
-o  Designed an automated pricing model that analyzes vehicle attributes to predict current 
-market value. Leveraged historical car data to train and test machine learning algorithms, 
-providing users with reliable price estimates to assist in buying or selling decisions. 
+ Developed a car price prediction model using machine learning, achieving over 96 R² 
 • Customer Retention Analysis • ↗ 
-o  Designed a predictive classification system aimed at forecasting customer turnover within 
-the telecommunications sector. By leveraging historical user data, I identified key factors 
-driving churn, which enabled the implementation of proactive measures to retain valuable 
-customers. 
+Built a churn prediction model achieving 85% accuracy with feature importance analysis to 
+identify key drivers of customer attrition. 
+ 
+Skills 
+• Applied Mathematics for AI: Calculus, Statistics and probability, linear algebra 
+• Programming Languages: Python, C++, C#, Java 
+• Database: Microsoft SQL Server  
+• Data Analysis & Visualization: Power bi, Matplotlib, Seaborn, Plotly 
+• Machine Learning: supervised and unsupervised learning algorithms  
+• Machine Learning: Regression, Classification, Clustering, Neural Network for Regression, Feature 
+Engineering, Model Evaluation, Cross Validation, Hyperparameter Tuning, Scikit-learn, TensorFlow 
+• Deep Learning: CNN, RNN, LSTM 
+• Computer Vision: Image preprocessing  
+• NLP 
+• AI Automation: n8n 
+• Web Scraping using python 
+• Data Manpulation: Pandas,NumPy 
+• Version Control: Git, GitHub 
+• Cloud: azure 
 Languages 
 • Arabic - Native  
 • English - Fluent 
- 
- 
